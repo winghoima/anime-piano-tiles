@@ -130,15 +130,6 @@
 
 ---
 
-## 🎨 Screenshots
-
-<div align="center">
-  <p><em>Gameplay with anime video background and rhythm notes</em></p>
-  <p><em>Song selection menu with anime logos</em></p>
-  <p><em>Results screen with accuracy and streak statistics</em></p>
-</div>
-
----
 
 ## 🤝 Contributing
 
@@ -160,26 +151,12 @@ Contributions are welcome! Here are some ways you can help:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 Acknowledgments
 
 - **LibGDX Community** for the amazing game development framework
 - **Anime Studios** for creating the incredible series featured in this game
 - **Open Source Contributors** who made this project possible
 - **Java Community** for keeping me awake till 3 AM (as quoted in the game! ☕)
-
----
-
-## 📞 Contact
-
-**Developer**: hoiwing the great  
-**Project**: Anime Piano Tiles Game  
-**Quote**: *"i love java"* - hoiwing the great
 
 ---
 
